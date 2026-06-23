@@ -1,0 +1,16 @@
+services:
+  ome:
+    image: ovenmedialabs/ovenmediaengine:latest
+    container_name: ovenmediaengine
+
+    restart: unless-stopped
+
+    ports:
+      - "1935:1935" # RTMP
+      - "3333:3333" # LLHLS HTTP
+      - "3334:3334" # LLHLS HTTPS
+      - "8081:8081" # API
+
+    volumes:
+      - ./conf:/opt/ovenmediaengine/bin/origin_conf
+      #- ./recordings:/mnt/recordings

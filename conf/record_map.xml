@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<RecordInfo>
+    <Record>
+        <Enable>true</Enable>
+        <StreamName>*</StreamName>
+
+        <FilePath>
+            /mnt/recordings/${Stream}/${StartTime:YYYYMMDDhhmmss}.mp4
+        </FilePath>
+
+        <InfoPath>
+            /mnt/recordings/${Stream}/info.xml
+        </InfoPath>
+    </Record>
+</RecordInfo>

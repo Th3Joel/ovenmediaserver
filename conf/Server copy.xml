@@ -1,0 +1,33 @@
+<Providers>
+    <RTMP>
+        <Port>1935</Port>
+    </RTMP>
+</Providers>
+<Publishers>
+    <LLHLS>
+        <ChunkDuration>0.5</ChunkDuration>
+        <SegmentDuration>6</SegmentDuration>
+    </LLHLS>
+
+    <!-- <FILE>
+        <RootPath>/mnt/recordings</RootPath>
+
+        <FilePath>
+            /${Application}/${Stream}/${StartTime:YYYYMMDDhhmmss}.mp4
+        </FilePath>
+
+        <InfoPath>
+            /${Application}/${Stream}/info.xml
+        </InfoPath>
+    </FILE> -->
+</Publishers>
+<Applications>
+    <Application>
+        <Name>live</Name>
+        <Type>live</Type>
+    </Application>
+</Applications>
+<!-- <StreamMap>
+    <Enable>true</Enable>
+    <Path>./record_map.xml</Path>
+</StreamMap> -->
